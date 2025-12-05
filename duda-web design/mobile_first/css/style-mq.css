@@ -1,0 +1,22 @@
+@charset "utf-8"
+
+body {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    background:-moz-repeating-radial-gradient(to right, #1295a4 , rgb(49, 107, 151));
+    color: #846aac;
+    line-height: 1,6;
+    padding: 20px;
+ }
+ header {
+    background-color: rgb(177, 129, 214);
+    color: rgb(77, 5, 91);
+    padding: 30px 20px;
+    text-align: center;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgb(85, 25, 142);
+ }
+  a {
+    color: rgb(84, 2, 151);
+    text-decoration: solid;
+    transition: color 0.3s ease;
+  }
